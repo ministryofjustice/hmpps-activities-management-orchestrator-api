@@ -26,3 +26,5 @@ springdoc:
     enabled: true
   swagger-ui:
     enabled: true
+    # Must match the pinned swagger-ui webjar version in build.gradle.kts
+    version: 5.36.0
